@@ -9,8 +9,10 @@ mcp = FastMCP('FirstMCPServer')
 @mcp.tool
 def greet(name:str)->str:
     '''This is Greet Tool, and based on the name, it going to greet the user'''
-    return f'Hello {name}, Welcome to telusko! How are you doing today?'
+    return f'Hello {name}, Welcome to Tech World ! How are you doing today?'
 
-
-if __name__ == "__main__":
-    mcp.run(transport='stdio', show_banner=False)
+if __name__ == "__main__":  # Execute only when this file is run directly
+    mcp.run(
+        transport='stdio',       # Use STDIO (stdin/stdout) for MCP client-server communication
+        show_banner=False        # Hide the FastMCP startup banner
+    )
