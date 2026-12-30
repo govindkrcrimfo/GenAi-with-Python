@@ -11,7 +11,6 @@ load_dotenv()
 
 SERVER_PATH = Path(__file__).parent / "server.py"
 
-
 async def main():
 
     # Create an MCP client and configure it to connect to the greeting MCP server
